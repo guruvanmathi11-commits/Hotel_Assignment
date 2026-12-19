@@ -1,0 +1,307 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6fa;
+  color: #24344d;
+}
+
+#root {
+  width: 100%;
+}
+
+/* Header */
+.navbar {
+  background: #102b4e;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* Navbar Buttons */
+.navbar button {
+  background: #e67e22;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  background: #ca6b16;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(135deg, #102b4e, #315b83);
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero h2 {
+  color: white;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #e0e8f2;
+}
+
+.hero input {
+  width: 60%;
+  max-width: 550px;
+  padding: 16px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 25px;
+}
+
+/* Buttons */
+button {
+  background: #2864b4;
+  color: white;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #102b4e;
+}
+
+/* Hotel Form */
+.hotel-form {
+  background: white;
+  width: 90%;
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #dce2eb;
+  text-align: center;
+}
+
+.hotel-form h2 {
+  color: #102b4e;
+  margin-bottom: 25px;
+}
+
+.hotel-form input,
+.hotel-form textarea {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: 1px solid #ccd5e2;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.hotel-form textarea {
+  min-height: 100px;
+}
+
+/* Hotel Section */
+.hotel-section {
+  padding: 35px 6%;
+}
+
+.hotel-section > h2 {
+  text-align: center;
+  color: #102b4e;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.hotel-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 25px;
+  padding: 20px 5%;
+  overflow-x: auto;
+}
+
+/* Hotel Cards */
+.hotel-card {
+  flex: 0 0 260px;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(16, 43, 78, 0.12);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.hotel-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(16, 43, 78, 0.2);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 240px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.hotel-details {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.hotel-details h3 {
+  color: #102b4e;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.hotel-details p {
+  color: #65748a;
+  line-height: 1.6;
+}
+
+/* Edit and Delete Buttons */
+.hotel-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.hotel-actions button {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 13px 10px;
+}
+
+/* Contact Section */
+.contact-section {
+  background: white;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 40px;
+}
+
+.contact-section h2 {
+  color: #102b4e;
+  font-size: 30px;
+}
+
+.contact-section p {
+  color: #65748a;
+  line-height: 1.8;
+}
+
+/* Footer */
+footer {
+  background: #102b4e;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+/* Mobile Design */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 15px;
+  }
+
+  .navbar h1 {
+    font-size: 20px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .hero input {
+    width: 95%;
+  }
+
+  .hotel-form {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .hotel-section {
+    padding: 20px;
+  }
+}
+
+/* HOTEL DETAILS PAGE */
+.hotel-detail-page {
+  max-width: 750px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(16, 43, 78, 0.12);
+}
+
+.hotel-detail-page h2,
+.hotel-detail-page h3 {
+  color: #102b4e;
+}
+
+.hotel-detail-page p {
+  color: #65748a;
+  line-height: 1.6;
+}
+
+.modal-hotel-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hotel-map {
+  width: 100%;
+  height: 300px;
+  border: none;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+  .hotel-map {
+    height: 250px;
+  }
+
+  .hotel-actions {
+    gap: 8px;
+  }
+}
